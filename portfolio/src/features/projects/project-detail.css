@@ -1,0 +1,152 @@
+.project-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .75rem;
+  margin: 0;
+  padding: .65rem 0 1.5rem;
+  list-style: none;
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.project-chapters { width: var(--home-width); margin-inline: auto; }
+.project-chapter { scroll-margin-top: 1.5rem; }
+
+.chapter-intro {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  min-height: 52svh;
+  padding: clamp(2.25rem, 7vw, 6.5rem) 0;
+  border-top: 1px solid var(--line);
+  background: radial-gradient(ellipse at 78% 50%, #2a1844 0%, transparent 54%);
+}
+
+.chapter-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1rem; }
+.chapter-title span { color: var(--accent); font-weight: 700; }
+.chapter-intro h2 {
+  margin: 0;
+  font-size: clamp(2.45rem, 9vw, 8rem);
+  line-height: 1.02;
+  letter-spacing: -.085em;
+  overflow-wrap: anywhere;
+}
+
+.chapter-intro > p {
+  max-width: 64ch;
+  margin: 1rem 0 .5rem;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.chapter-links { display: flex; flex-wrap: wrap; gap: .65rem 1.15rem; }
+.chapter-links a { font-size: .85rem; font-weight: 700; }
+
+.chapter-metric {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .9rem 1.5rem;
+  margin: .85rem 0;
+  padding: .7rem 1rem;
+  border-inline-start: 2px solid var(--accent);
+}
+
+.chapter-metric dt { color: var(--muted); font-size: .8rem; }
+.chapter-metric dd { margin: 0; color: var(--accent); font-size: 1.75rem; font-weight: 800; }
+.chapter-metric small { color: var(--muted); font-size: .75rem; font-weight: 400; }
+
+.scene-visual {
+  --scene-progress: 1;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 15rem;
+  aspect-ratio: 16 / 10;
+  max-height: max(15rem, 75svh);
+  padding: clamp(.75rem, 3vw, 2rem);
+  overflow: hidden;
+  border-radius: .9rem;
+  background: radial-gradient(ellipse at 50% 58%, #3e2863, #191125 66%, #120e1c);
+}
+
+.preview-layer .scene-visual { --scene-progress: inherit; }
+
+.scene-visual::after {
+  z-index: -1;
+  position: absolute;
+  inset: -20%;
+  background-image: linear-gradient(#c6a7ff14 1px, transparent 1px),
+    linear-gradient(90deg, #c6a7ff14 1px, transparent 1px);
+  background-size: 2.5rem 2.5rem;
+  transform: translateX(calc(4% - 8% * var(--scene-progress, 1)));
+  content: "";
+}
+
+.scene-gameplay {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: max(15rem, 75svh);
+  margin: 0;
+  overflow: hidden;
+  border-radius: .8rem;
+  background: #100d1a;
+}
+
+.gameplay-video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.scene-gameplay figcaption { padding: .75rem; color: var(--muted); font-size: .8rem; }
+
+.scene-flow {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: clamp(.75rem, 2vw, 1.5rem);
+  width: min(100%, 24rem);
+}
+
+.scene-flow::before {
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: 2px;
+  background: linear-gradient(#5d3d91, #e4c8ff);
+  box-shadow: 0 0 1rem #bd87ff;
+  transform: scaleY(var(--scene-progress, 1));
+  transform-origin: top;
+  content: "";
+}
+
+.scene-node {
+  --arrival: clamp(0, calc((var(--scene-progress, 1) - var(--delay, 0)) * 2), 1);
+  z-index: 1;
+  width: min(90%, 18rem);
+  padding: clamp(.55rem, 1.6vw, .9rem);
+  border: 1px solid #a680de90;
+  border-radius: .5rem;
+  background: #1b132bea;
+  box-shadow: 0 .75rem 1.5rem #07040e65;
+  text-align: center;
+  font: 700 clamp(.72rem, 2vw, 1.05rem) ui-monospace, monospace;
+  opacity: calc(.42 + .58 * var(--arrival));
+  transform: translateX(calc(var(--direction, 1) * 1.6rem * (1 - var(--arrival))));
+}
+
+.scene-node[data-order="1"] { --delay: .2; --direction: -1; }
+.scene-node[data-order="2"] { --delay: .4; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .chapter-title, .inline-preview {
+      animation: chapter-enter linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+  }
+}
+
+@keyframes chapter-enter {
+  from { opacity: .65; transform: translateY(1.5rem); }
+  to { opacity: 1; transform: translateY(0); }
+}

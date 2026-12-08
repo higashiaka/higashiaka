@@ -24,6 +24,22 @@ const donghyeok = {
 };
 ```
 
+## Education & Activities
+
+### 동양미래대학교 · 재학
+
+- 컴퓨터소프트웨어과
+- 컴퓨터공학부 전공동아리 **CAN 총무** (2025)
+
+### 광운전자공업고등학교 · 졸업
+
+- 전자로봇과 기능반 **부회장** (2020~2021)
+
+### UMC
+
+- 10th Node.js 챌린저 · **베스트 파트원**
+- **폰쉼 백엔드 팀장**
+
 ## Tech Stack
 
 <div align="center">
@@ -65,110 +81,53 @@ const donghyeok = {
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/higashiaka/Overlay-Trans">Overlay-Trans</a></h3>
+      <p><strong>방송 오디오를 기기에서 인식·번역하는 자막 도구</strong></p>
+      <p>Chrome 방송 탭의 오디오를 기기에서 인식·번역하고, 자막을 영상에 동기화합니다.</p>
+      <ul>
+        <li>선택한 탭의 오디오를 PCM으로 변환</li>
+        <li>별도 버퍼로 영상과 자막의 시점 동기화</li>
+        <li>whisper.cpp와 llama.cpp 기반 온디바이스 AI 구성</li>
+      </ul>
+      <p>C++ · AudioWorklet · whisper.cpp · llama.cpp</p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/higashiaka/Spotchzxk">Spotchzxk</a></h3>
-      <p><strong>치지직 스트리머 기반 실시간 모의 주식 거래소</strong></p>
-      <p>치지직 스트리머를 하나의 종목으로 등록하고, 사용자가 가상 원화로 매수/매도하는 실시간 거래 서비스입니다.</p>
+      <p><strong>실제 출시한 치지직 스트리머 모의 주식 거래소</strong></p>
+      <p>치지직 스트리머를 종목으로 삼아 가상 원화로 실시간 매수·매도하는 서비스입니다.</p>
       <ul>
-        <li>CPAMM 기반 시장가 체결, 지정가 주문, 미체결 주문 취소 구현</li>
-        <li>포트폴리오, 평균단가, 실현손익, 배당, 랭킹, 확성기 기능 구성</li>
-        <li>STOMP WebSocket으로 가격, 체결, 캔들, 배당, 접속자 수 실시간 반영</li>
-        <li>Firebase Auth, FingerprintJS, MySQL, Redis, Flyway, Nginx 운영 구조 적용</li>
+        <li>CPAMM 기반 시장가 체결, 지정가 주문과 주문 취소 구현</li>
+        <li>STOMP WebSocket으로 가격, 체결, 배당과 접속자 수 전달</li>
+        <li>MySQL에 주문·보유 자산을 저장하고 평균 단가와 실현 손익 조회</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/WebSocket-111827?style=flat-square" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/higashiaka/mana-neukgu">ManaToon</a></h3>
-      <p><strong>AI 웹툰 제작 및 공유 플랫폼</strong></p>
-      <p>사용자가 AI로 웹툰 이미지를 만들고, 말풍선을 배치해 작품을 제작/게시할 수 있는 창작 플랫폼입니다.</p>
-      <ul>
-        <li>DALL-E 3, Stable Diffusion XL, Flux 기반 AI 이미지 생성 흐름 설계</li>
-        <li>BYOK 방식으로 사용자 API 키를 활용해 운영자 비용 부담 최소화</li>
-        <li>IndexedDB 임시저장, 게시 시 서버 업로드, Cloudflare R2 이미지 저장</li>
-        <li>React/Vite/Tailwind 클라이언트와 Express/Prisma/PostgreSQL 서버 구성</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-        <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-      </p>
+      <p>Spring Boot · React · STOMP · MySQL</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/higashiaka/Fair-Scout-AI">Fair-Scout-AI</a></h3>
-      <p><strong>박람회 정보 자동 수집 및 AI 분석 알림 시스템</strong></p>
-      <p>외부 박람회 정보를 자동으로 수집하고 AI로 분석한 뒤, 관심 조건에 맞춰 알림을 보내는 시스템입니다.</p>
+      <h3><a href="https://github.com/TeamCAN/planet">PLANET</a></h3>
+      <p><strong>브라우저에서 즐기는 3D 멀티플레이 게임</strong></p>
+      <p>Team Universe의 4인 프로젝트로, Snow의 눈덩이 경쟁과 Ember의 전투·증강을 제공합니다.</p>
       <ul>
-        <li>Playwright/Axios 기반 웹 데이터 수집 파이프라인 구성</li>
-        <li>Groq SDK를 활용한 AI 요약/분류/분석 흐름 구현</li>
-        <li>node-cron 스케줄링, MySQL 저장소, Winston 로깅 적용</li>
-        <li>Telegram Bot과 Express API를 통한 멀티 채널 연동 기반 마련</li>
+        <li>멀티플레이 세션을 전용 서버로 이전하고 행성별 매칭 구현</li>
+        <li>Snow의 원격 눈덩이 반경 동기화와 실시간 순위표 구현</li>
+        <li>Ember의 NPC·아이템 서버 관리와 경험치·레벨업·스킬 선택 흐름 추가</li>
+        <li>캐릭터 편집기와 모바일 터치 조작·반응형 HUD 구현</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI_Analysis-6366F1?style=flat-square" />
-      </p>
+      <p>React Three Fiber · Three.js · Rapier · Spring Boot · Socket.IO · Firebase</p>
+      <p><a href="https://planet-87l.pages.dev/">플레이하기</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/higashiaka/Fair-Scout-Admin">Fair-Scout-Admin</a></h3>
-      <p><strong>Fair-Scout 운영 관리자 콘솔</strong></p>
-      <p>Fair-Scout 서비스의 수집 이벤트, API 키, 운영 지표를 관리하는 Spring Boot 기반 관리자 웹입니다.</p>
+      <h3><a href="https://github.com/umc-phoneshim/PhoneShim-Backend">폰쉼</a></h3>
+      <p><strong>스마트폰 사용을 줄이고 집중을 돕는 서비스</strong></p>
+      <p>팀장으로 참여한 Android 서비스의 백엔드로, 사용 기록, 목표 설정, 주의 앱 관리와 리마인더를 지원합니다.</p>
       <ul>
-        <li>Thymeleaf 기반 대시보드, 이벤트 목록, API 키 관리 화면 구현</li>
-        <li>Spring Security 로그인과 관리자 권한 보호 구성</li>
-        <li>WebClient로 Fair-Scout API와 통신하고 운영 데이터를 조회/관리</li>
-        <li>JPA, Validation, Actuator, MySQL/H2 프로필을 활용한 운영형 구조</li>
+        <li>Express·Prisma로 주의 앱과 리마인더 CRUD 구현</li>
+        <li>JWT 기반 사용자 접근 제한, 시간대 중복과 앱 소유권 검증</li>
+        <li>Socket.IO 사용자별 room으로 리마인더 변경 이벤트 전달</li>
+        <li>Google ID 토큰의 서명과 audience 서버 검증</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/higashiaka/disk-monitor">Disk Monitor</a></h3>
-      <p><strong>Windows 실시간 디스크 모니터링 데스크톱 앱</strong></p>
-      <p>Windows 환경에서 디스크 사용량, 읽기/쓰기 속도, 온도 정보를 실시간으로 확인하는 데스크톱 앱입니다.</p>
-      <ul>
-        <li>FastAPI 백엔드로 디스크 상태와 I/O 메트릭 제공</li>
-        <li>Electron + React 기반 데스크톱 UI와 투명 오버레이 모드 구현</li>
-        <li>항상 위 표시, 작업 중 모니터링 가능한 컴팩트 화면 구성</li>
-        <li>PyInstaller/Electron Builder 기반 단일 설치 파일 패키징 흐름 구성</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/higashiaka/planet">planet</a></h3>
-      <p><strong>React Three Fiber 기반 3D 멀티플레이 행성 프로젝트</strong></p>
-      <p>작은 행성 위에서 플레이어가 이동하고 상호작용하는 3D 웹 프로젝트입니다.</p>
-      <ul>
-        <li>Three.js, React Three Fiber, drei 기반 3D 씬 구성</li>
-        <li>Rapier 물리 엔진과 구형 중력 시스템을 활용한 플레이어 이동 구현</li>
-        <li>PeerJS, Firebase 기반 계정/저장/멀티플레이 동기화 기능 구성</li>
-        <li>Zustand, Koota ECS, postprocessing으로 상태와 렌더링 구조 분리</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Rapier-111827?style=flat-square" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-      </p>
+      <p>TypeScript · Express · PostgreSQL · Prisma · Socket.IO</p>
     </td>
   </tr>
 </table>
@@ -179,12 +138,10 @@ const donghyeok = {
 
 | 프로젝트 | 핵심 경험 | 키워드 |
 | --- | --- | --- |
-| Spotchzxk | 실시간 거래 엔진, WebSocket, 운영 배포 | Spring Boot, React, STOMP, MySQL, Redis |
-| ManaToon | AI 생성형 콘텐츠 제작 플로우 | React, Express, Prisma, R2, BYOK |
-| Fair-Scout-AI | 자동 수집, AI 분석, 알림 자동화 | TypeScript, Playwright, Groq, Telegram |
-| Fair-Scout-Admin | 운영자 콘솔과 API 관리 | Spring Boot, Thymeleaf, Security, JPA |
-| Disk Monitor | Windows 데스크톱 모니터링 앱 | FastAPI, Electron, React, PyInstaller |
-| planet | 3D Web, 물리, 멀티플레이 | Three.js, R3F, Rapier, PeerJS, Firebase |
+| Overlay-Trans | 온디바이스 음성 인식·번역, 영상·자막 동기화 | C++, AudioWorklet, whisper.cpp, llama.cpp |
+| Spotchzxk | 실시간 거래 엔진, WebSocket, 서비스 출시·운영 | Spring Boot, React, STOMP, MySQL |
+| PLANET | 전용 서버 이전, 행성별 매칭, 3D 멀티플레이 | R3F, Rapier, Spring Boot, Socket.IO, Firebase |
+| 폰쉼 | 팀장, 리마인더 API, 사용자별 이벤트 동기화 | TypeScript, Express, PostgreSQL, Prisma, Socket.IO |
 
 ## What I Like To Build
 
